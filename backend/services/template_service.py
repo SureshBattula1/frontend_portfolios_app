@@ -2,6 +2,7 @@ from typing import List, Optional
 from fastapi import HTTPException, status
 from motor.motor_asyncio import AsyncIOMotorDatabase
 from models.template import Template, TemplateCreate, TemplateUpdate, TemplateResponse, TemplateCategory
+from datetime import datetime
 
 class TemplateService:
     def __init__(self, db: AsyncIOMotorDatabase):
